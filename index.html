@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Bahan Ajar — Universitas Terbuka</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero {
+      min-height: calc(100vh - 60px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .hero-content { max-width: 560px; }
+    .hero-logo {
+      width: 72px; height: 72px;
+      background: linear-gradient(135deg, #1a5fd1, #0f2d6b);
+      border-radius: 20px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2rem;
+      margin: 0 auto 24px;
+      box-shadow: 0 8px 24px rgba(26,95,209,.3);
+    }
+    .hero h1 { font-size: 2rem; font-weight: 700; color: var(--text); margin-bottom: 8px; line-height: 1.3; }
+    .hero h1 span { color: var(--primary); }
+    .hero p  { color: var(--text-muted); margin-bottom: 32px; font-size: 1rem; }
+    .hero-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      text-align: left;
+    }
+    .hero-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      text-decoration: none;
+      color: var(--text);
+      transition: all .25s;
+      box-shadow: var(--shadow);
+    }
+    .hero-card:hover {
+      border-color: var(--primary);
+      box-shadow: 0 6px 24px rgba(26,95,209,.15);
+      transform: translateY(-3px);
+    }
+    .hero-card-icon { font-size: 2rem; margin-bottom: 12px; }
+    .hero-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+    .hero-card p  { font-size: .82rem; color: var(--text-muted); line-height: 1.5; }
+    .hero-card .arrow { margin-top: 12px; color: var(--primary); font-weight: 700; font-size: .85rem; }
+    .badge-new {
+      display: inline-block;
+      background: var(--primary-lt);
+      color: var(--primary);
+      font-size: .7rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+      📚 <span>UT</span> Sistem Bahan Ajar
+    </a>
+    <div class="navbar-links">
+      <a href="index.html" class="active">🏠 Beranda</a>
+      <a href="stok.html">📦 Stok Bahan Ajar</a>
+      <a href="tracking.html">🚚 Tracking DO</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-content">
+      <div class="hero-logo">📚</div>
+      <span class="badge-new">Tugas Praktik 2 — Vue.js</span>
+      <h1>Sistem <span>Bahan Ajar</span><br>Universitas Terbuka</h1>
+      <p>Kelola stok bahan ajar seluruh UT-Daerah dan pantau pengiriman Delivery Order secara terintegrasi.</p>
+
+      <div class="hero-cards">
+        <a href="stok.html" class="hero-card">
+          <div class="hero-card-icon">📦</div>
+          <h3>Stok Bahan Ajar</h3>
+          <p>Kelola inventaris, filter stok menipis, tambah & edit data bahan ajar.</p>
+          <div class="arrow">Buka →</div>
+        </a>
+        <a href="tracking.html" class="hero-card">
+          <div class="hero-card-icon">🚚</div>
+          <h3>Tracking DO</h3>
+          <p>Buat & pantau Delivery Order bahan ajar ke seluruh mahasiswa.</p>
+          <div class="arrow">Buka →</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
